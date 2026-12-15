@@ -55,9 +55,7 @@ Passionate about building scalable web applications, serverless architectures, a
 
 ### 🏅 Credentials
 
-<a href="https://www.credly.com/go/GkTg29E0tZ6XoBozcQA1LQ" target="_blank">
-  <img src="https://img.shields.io/badge/Google%20Cloud-Certified-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Badge" />
-</a>
+[![Google Cloud Certified](https://img.shields.io/badge/Google%20Cloud-Certified-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.credly.com/go/GkTg29E0tZ6XoBozcQA1LQ)
 
 👉 [Verify my badge on Credly](https://www.credly.com/go/GkTg29E0tZ6XoBozcQA1LQ)
 
@@ -65,11 +63,20 @@ Passionate about building scalable web applications, serverless architectures, a
 
 ### 📊 GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=azanasghar1813&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=azanasghar1813&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
+### 🤝 Let's Connect
+
 📥 Feel free to explore my repositories or connect with me for collaborations!
+
+- 🌐 [Portfolio](https://azanasghar.me)
+- 💻 [GitHub](https://github.com/azanasghar1813)
+- 💼 [LinkedIn](https://linkedin.com/in/azanasghar)
+
+---
+
+**Building. Learning. Innovating. 🚀**
